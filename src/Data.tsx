@@ -1,0 +1,138 @@
+export type Course = {
+  id: number;
+  title: string;
+  shortDescription: string;
+  fullDescription: string;
+  lessonsCount: number;
+  level: "Beginner" | "Intermediate" | "Advanced";
+  price: number;
+  category: string;
+  duration: string;
+  days: string[];
+  time: string;
+  instructor: string;
+  language: string;
+};
+
+export const coursesData: Course[] = [
+  {
+    id: 1,
+    title: "React Basics",
+    shortDescription: "Learn React from scratch",
+    fullDescription: "Complete beginner-friendly React course covering components, hooks and routing.",
+    lessonsCount: 24,
+    level: "Beginner",
+    price: 99,
+    category: "Frontend",
+    duration: "4 Weeks",
+    days: ["Sun", "Tue"],
+    time: "18:00 - 20:00",
+    instructor: "Ahmed Ali",
+    language: "English",
+  },
+  {
+    id: 2,
+    title: "Advanced React",
+    shortDescription: "Hooks, performance & patterns",
+    fullDescription: "Advanced React concepts including optimization, context API and best practices.",
+    lessonsCount: 30,
+    level: "Advanced",
+    price: 149,
+    category: "Frontend",
+    duration: "6 Weeks",
+    days: ["Mon", "Wed"],
+    time: "19:00 - 21:00",
+    instructor: "Mohammed Saleh",
+    language: "English",
+  },
+  {
+    id: 3,
+    title: "TypeScript Essentials",
+    shortDescription: "Type-safe JavaScript for large apps",
+    fullDescription: "Learn TypeScript fundamentals and how to integrate types into modern projects.",
+    lessonsCount: 18,
+    level: "Intermediate",
+    price: 79,
+    category: "Frontend",
+    duration: "3 Weeks",
+    days: ["Tue", "Thu"],
+    time: "17:00 - 19:00",
+    instructor: "Lina Hassan",
+    language: "English",
+  },
+  {
+    id: 4,
+    title: "Node.js & APIs",
+    shortDescription: "Build scalable backend services",
+    fullDescription: "Node.js fundamentals, REST APIs, authentication, and deployment techniques.",
+    lessonsCount: 22,
+    level: "Intermediate",
+    price: 119,
+    category: "Backend",
+    duration: "5 Weeks",
+    days: ["Sat"],
+    time: "10:00 - 13:00",
+    instructor: "Omar Khaled",
+    language: "English",
+  },
+  {
+    id: 5,
+    title: "UI/UX Design Basics",
+    shortDescription: "Design beautiful interfaces",
+    fullDescription: "Principles of user-centered design, wireframing, and prototyping with popular tools.",
+    lessonsCount: 16,
+    level: "Beginner",
+    price: 69,
+    category: "Design",
+    duration: "4 Weeks",
+    days: ["Wed"],
+    time: "18:00 - 20:00",
+    instructor: "Sara Mostafa",
+    language: "English",
+  },
+  {
+    id: 6,
+    title: "Python for Data",
+    shortDescription: "Intro to data analysis with Python",
+    fullDescription: "Python fundamentals, pandas, data visualization and basic machine learning workflows.",
+    lessonsCount: 28,
+    level: "Intermediate",
+    price: 129,
+    category: "Data",
+    duration: "6 Weeks",
+    days: ["Sun", "Tue"],
+    time: "16:00 - 18:00",
+    instructor: "Nadia Youssef",
+    language: "English",
+  },
+  {
+    id: 7,
+    title: "Fullstack Project",
+    shortDescription: "Build a complete web app",
+    fullDescription: "End-to-end project course covering frontend, backend and deployment practices.",
+    lessonsCount: 40,
+    level: "Advanced",
+    price: 199,
+    category: "Fullstack",
+    duration: "8 Weeks",
+    days: ["Mon", "Thu"],
+    time: "19:00 - 21:00",
+    instructor: "Khaled Mahmoud",
+    language: "English",
+  },
+  {
+    id: 8,
+    title: "CSS Animations",
+    shortDescription: "Bring interfaces to life",
+    fullDescription: "Practical CSS animations, transitions and motion design techniques.",
+    lessonsCount: 10,
+    level: "Beginner",
+    price: 49,
+    category: "Frontend",
+    duration: "2 Weeks",
+    days: ["Fri"],
+    time: "14:00 - 16:00",
+    instructor: "Mona Fawzy",
+    language: "English",
+  },
+];
